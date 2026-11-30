@@ -7,7 +7,10 @@
       "kind": "literature",
       "title": "Іван Багряний, «Тигролови»",
       "links": [
-        { "label": "Презентація (PDF)", "url": "presentations/tygrolovy.pdf" }
+        {
+          "label": "Презентація (PDF)",
+          "url": "presentations/tygrolovy.pdf"
+        }
       ]
     },
     {
@@ -29,6 +32,13 @@
       "date": "2026-11-14",
       "kind": "history",
       "title": "Від створення козаччини до ліквідації Запорозької Січі",
+      "links": []
+    },
+    {
+      "number": 5,
+      "date": "2026-11-29",
+      "kind": "literature",
+      "title": "Іван Нечуй-Левицький, «Кайдашева сім'я»",
       "links": []
     }
   ]

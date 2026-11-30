@@ -17,8 +17,18 @@
       "year": "1928",
       "era": "Розстріляне відродження",
       "meeting": 3,
-      "score": null,
+      "score": 7.5,
       "cover": "assets/covers/misto.jpg",
+      "note": ""
+    },
+    {
+      "authorId": "nechui",
+      "title": "Кайдашева сім'я",
+      "year": "1878",
+      "era": "Реалізм і модернізм",
+      "meeting": 5,
+      "score": 8,
+      "cover": "",
       "note": ""
     }
   ]
