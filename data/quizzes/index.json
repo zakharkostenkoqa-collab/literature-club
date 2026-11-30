@@ -40,6 +40,16 @@
       "meeting": 4,
       "file": "data/quizzes/kozaky-sich.json",
       "status": "ready"
+    },
+    {
+      "id": "kaidasheva",
+      "label": "Кайдашева сім'я",
+      "title": "Перевірка на Кайдаша",
+      "author": "Іван Нечуй-Левицький",
+      "book": "Кайдашева сім'я",
+      "meeting": 5,
+      "file": "data/quizzes/kaidasheva.json",
+      "status": "ready"
     }
   ]
 }
