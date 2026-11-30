@@ -3,6 +3,7 @@
   "meetingNumber": 6,
   "emblem": {
     "type": "literature",
+    "src": "assets/emblems/Rivnovaha.jpg",
     "label": "Літературна зустріч"
   },
   "date": "26 грудня 2026",
