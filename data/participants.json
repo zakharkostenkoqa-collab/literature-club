@@ -3,7 +3,7 @@
   "members": [
     { "name": "Андрій", "photo": "assets/participants/Andy.jpg", "favorite": "", "rating": 344 },
     { "name": "Аня", "photo": "assets/participants/Ann.jpg", "favorite": "", "rating": 96 },
-    { "name": "Дарина", "photo": "assets/participants/Daryna.jpg", "favorite": "", "rating": 96 },
-    { "name": "Захар", "photo": "assets/participants/Zakhar.jpg", "favorite": "", "rating": 296 }
+    { "name": "Дарина", "photo": "assets/participants/Daryna.jpg", "favorite": "", "rating": 208 },
+    { "name": "Захар", "photo": "assets/participants/Zakhar.jpg", "favorite": "", "rating": 360 }
   ]
 }
